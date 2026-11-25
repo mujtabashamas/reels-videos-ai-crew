@@ -1,0 +1,34 @@
+import subprocess, pathlib, json, math
+HERE = pathlib.Path(__file__).parent
+AT1 = 26.05; SH1 = 4.6; AT2 = 81.3; SH2 = 6.6; DUR = 83.9 + SH1 + SH2
+rnd = lambda n: (math.sin(n * 127.1 + 311.7) * 43758.5453) % 1.0
+A = HERE / "audio"; voice = A / "s3r1-voice-v.wav"
+subprocess.run(["ffmpeg","-v","error","-y","-i",str(A/"s3r1-voice.mp3"),"-filter_complex",f"[0:a]aresample=44100,atrim=0:{AT1},asetpts=PTS-STARTPTS[a];[0:a]aresample=44100,atrim={AT1},asetpts=PTS-STARTPTS[b];anullsrc=r=44100:cl=mono,atrim=0:{SH1}[s1];[a][s1][b]concat=n=3:v=0:a=1",str(voice)],check=True); music = HERE / "music/music-4-alexgrohl-drone.mp3"
+START = 0.0      # same bed and same settings as Reels 1 to 5
+def sfx(name, expr, d):
+    subprocess.run(["ffmpeg","-v","error","-y","-f","lavfi","-i",f"aevalsrc='{expr}':d={d}:s=44100","-ac","2",str(A/f"s3r1-sfx-{name}.wav")],check=True)
+sfx("tick",  "sin(2*PI*1760*t)*exp(-60*t)*0.5", 0.25)
+sfx("soft",  "sin(2*PI*1100*t)*exp(-30*t)*0.35", 0.3)
+sfx("thud",  "(sin(2*PI*62*t)*0.9+sin(2*PI*93*t)*0.4)*exp(-7*t)", 1.2)
+sfx("chime", "(sin(2*PI*880*t)+0.6*sin(2*PI*1318.5*t)+0.35*sin(2*PI*1760*t))*exp(-2.4*t)*0.28", 3.5)
+sfx("coin",  "sin(2*PI*2100*t)*exp(-26*t)*0.3+sin(2*PI*3150*t)*exp(-34*t)*0.12", 0.3)
+sfx("rise",  "sin(2*PI*(180*t+260*t*t))*0.35*exp(-1.6*t)*min(1,t*8)", 1.8)
+cues = [("soft", 0.4, 0.7), ("rise", 2.2, 0.5), ("thud", 5.4, 0.7), ("chime", 8.0, 0.7), ("soft", 14.0, 0.6), ("soft", 16.0, 0.7), ("soft", 17.4, 0.6),
+        ("soft", 20.9, 0.7), ("soft", 21.7, 0.6), ("soft", 22.3, 0.6), ("rise", 23.5, 0.5), ("soft", 24.5, 0.6), ("soft", 28.8, 0.7), ("coin", 30.8, 0.8), ("coin", 31.8, 0.8), ("coin", 32.8, 0.8), ("soft", 35.0, 0.7), ("thud", 36.2, 0.6),
+        ("soft", 39.2, 0.7), ("soft", 41.2, 0.7), ("rise", 44.0, 0.5), ("soft", 46.5, 0.7), ("chime", 50.8, 0.7), ("soft", 56.2, 0.7), ("rise", 58.6, 0.5), ("chime", 62.2, 0.9), ("thud", 62.6, 0.6), ("rise", 68.4, 0.5), ("chime", 70.0, 0.8), ("chime", 78.6, 0.8), ("chime", 80.4, 0.8)]
+cues = [(n, (t + SH1 if t >= AT1 else t), g) for n, t, g in cues]
+cues += [("chime", AT1 + 0.35, 0.9), ("soft", AT1 + 2.45, 0.9), ("chime", AT2 + SH1 + 0.35, 0.9), ("soft", AT2 + SH1 + 2.8, 0.9), ("chime", AT2 + SH1 + 3.0, 0.5)]
+inputs = ["-i", str(voice), "-ss", str(START), "-i", str(music)]
+for n, _, _ in cues: inputs += ["-i", str(A / f"s3r1-sfx-{n}.wav")]
+# music: normalise, then a hush on "Nothing ever has" (32.7 to 33.9) before the track's swell arrives
+dip = "volume=1"
+fc = [f"[1:a]atrim=0:{DUR},asetpts=PTS-STARTPTS,aresample=44100,aformat=channel_layouts=stereo,loudnorm=I=-25.5:TP=-3:LRA=7,{dip},afade=t=in:st=0:d=0.3,afade=t=out:st={DUR-5}:d=5[m]",
+      f"[0:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={DUR},atrim=0:{DUR}[v]","[v]asplit=2[v1][v2]",
+      "[m][v1]sidechaincompress=threshold=0.015:ratio=6:attack=40:release=700[d0]","[d0]volume='1+4.0*max(0,1-t/6)':eval=frame[d]"]
+labels = []
+for i, (n, t, g) in enumerate(cues):
+    fc.append(f"[{i+2}:a]aresample=44100,aformat=channel_layouts=stereo,volume={g},adelay={int(t*1000)}|{int(t*1000)}[s{i}]"); labels.append(f"[s{i}]")
+fc.append("[d][v2]" + "".join(labels) + f"amix=inputs={2+len(cues)}:duration=longest:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=9,atrim=0:{DUR}")
+out = A / "s3r1-mix.wav"
+subprocess.run(["ffmpeg","-v","error","-y",*inputs,"-filter_complex",";".join(fc),"-t",str(DUR),"-ar","44100",str(out)],check=True)
+subprocess.run(["cp", str(out), str(HERE/"reel/public/s3r1-mix.wav")]); print("wrote", out.name)

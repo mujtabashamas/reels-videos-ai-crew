@@ -1,0 +1,9 @@
+# local-only files. Finished Reels (reelN-post/*.mp4) and the clip library (reel/public/*.mp4) ARE committed.
+# Mixes are rebuilt with build_mix_reelN.py; the music track is licensed (see music/SOURCES.md); renders are rebuilt with Remotion.
+*.wav
+*.zip
+music/*.mp3
+.DS_Store
+reel/node_modules/
+reel/out/
+.env

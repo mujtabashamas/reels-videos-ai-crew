@@ -1,0 +1,12 @@
+.DS_Store
+.env
+*.env
+node_modules/
+out/
+*.wav
+*.zip
+video/music/*.mp3
+video/audio/
+video/avatar-poc/*.mp4
+video/avatar-poc/*.mp3
+video/avatar-poc/photo.png

@@ -1,0 +1,257 @@
+<!doctype html><html lang=en><meta charset=utf-8><title>How these reels are made</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#14110f;--bg:#0b0a0a;--wine:#7a1f2b;--cream:#f3e3a8;--paper:#fbf8f2;--mute:#6b645c;--line:#d9d2c5}
+html,body{margin:0;background:#fff}
+body{font:11.5pt/1.6 'Source Serif 4',Georgia,serif;color:var(--ink)}
+.page{width:210mm;height:297mm;padding:20mm 18mm 18mm;page-break-after:always;position:relative;overflow:hidden}
+.page:last-child{page-break-after:auto}
+.dark{background:var(--bg);color:#f6efe0}
+.folio{position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;font:500 8.5pt 'Inter Tight',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.dark .folio{color:#8d8475}
+h1{font:800 40pt/1.02 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:0 0 10pt}
+h2{font:800 22pt/1.1 'Inter Tight',sans-serif;letter-spacing:-.015em;margin:0 0 14pt}
+h2 .n{display:inline-block;width:34pt;color:var(--wine)}
+h3{font:700 12.5pt/1.3 'Inter Tight',sans-serif;margin:16pt 0 5pt}
+p{margin:0 0 9pt}
+.lead{font-size:13.5pt;line-height:1.5;color:#2b2622}
+.kicker{font:600 9pt 'Inter Tight',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--wine);margin-bottom:8pt}
+.dark .kicker{color:var(--cream)}
+figure{margin:10pt 0 12pt}
+figure img{width:100%;display:block;border-radius:4pt}
+figcaption{font:500 9pt/1.4 'Inter Tight',sans-serif;color:var(--mute);margin-top:5pt}
+.dark figcaption{color:#a39a8a}
+table{border-collapse:collapse;width:100%;margin:6pt 0 12pt;font-size:10.5pt}
+th,td{text-align:left;vertical-align:top;padding:6pt 8pt;border-bottom:.6pt solid var(--line)}
+th{font:600 8.5pt 'Inter Tight',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);border-bottom:1pt solid var(--ink)}
+td.n{text-align:right;white-space:nowrap;font-family:'Inter Tight',sans-serif;font-weight:600}
+ul,ol{margin:0 0 10pt 16pt;padding:0}
+li{margin-bottom:5pt}
+.facts{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8pt;margin-top:14pt}
+.fact{border:1pt solid #3a3230;border-radius:6pt;padding:12pt 14pt}
+.fact b{display:block;font:800 18pt/1 'Inter Tight',sans-serif;color:var(--cream);margin-bottom:4pt}
+.fact span{font:500 9pt 'Inter Tight',sans-serif;color:#cfc5b2}
+.card{border:1pt solid var(--line);border-radius:6pt;padding:12pt 14pt;margin:0 0 10pt;background:var(--paper)}
+.card h3{margin:0 0 4pt}
+.card .t{float:right;font:600 9.5pt 'Inter Tight',sans-serif;color:var(--wine);margin-left:10pt}
+.prompt{font:10pt/1.5 'JetBrains Mono',monospace;background:#1b1716;color:#f1e9d6;border-radius:6pt;padding:11pt 13pt;margin:6pt 0 12pt;white-space:pre-wrap}
+.prompt .l{color:#e3c879}
+.callout{border-left:3pt solid var(--wine);padding:4pt 0 4pt 12pt;margin:10pt 0 14pt;font-size:11pt}
+.loop{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10pt;margin:12pt 0 16pt}
+.loop div{border:1pt solid var(--line);border-radius:6pt;padding:12pt;background:var(--paper)}
+.loop b{display:block;font:800 13pt 'Inter Tight',sans-serif;margin-bottom:4pt}
+.loop small{font:500 9pt 'Inter Tight',sans-serif;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18pt}
+.pal{display:flex;gap:6pt;margin:4pt 0 8pt}.pal i{display:block;width:28pt;height:28pt;border-radius:4pt;border:.5pt solid #999}
+.check li{list-style:none;margin-left:-16pt;padding-left:18pt;position:relative;margin-bottom:3pt}
+.check li:before{content:"";position:absolute;left:0;top:5pt;width:9pt;height:9pt;border:1pt solid var(--ink);border-radius:2pt}
+</style>
+<body>
+<!-- 1 COVER -->
+<section class="page dark">
+<div class=kicker>Reel breakdown · October 2026</div>
+<h1>How these reels<br>are made.</h1>
+<p class=lead style="color:#d8cfbb;max-width:150mm;margin-bottom:16pt">Two reels from @anshida.azeez, taken apart. What they are, the route that gets there with the least skill and the most AI, what it costs including retakes, and how long it takes.</p>
+<figure><img src="img/clip-a.png"><figcaption>Clip A · "One sentence. 1,000,000 good deeds." · 52 s · twelve frames across the reel</figcaption></figure>
+<div class=facts>
+<div class=fact><b>0</b><span>video-model credits used. These are not AI video.</span></div>
+<div class=fact><b>3 colours</b><span>burgundy, cream, white on black. That is the whole look.</span></div>
+<div class=fact><b>2 to 4 h</b><span>per reel once your setup exists, mostly giving notes.</span></div>
+<div class=fact><b>≈ US$40 / mo</b><span>for the full stack. Credits per reel are near zero.</span></div>
+</div>
+<p style="font:9.5pt 'Inter Tight',sans-serif;color:#8d8475;margin-top:22pt">Prepared from an analysis of the two downloaded clips (720×1280, 30 fps, 52 s and 45 s). Frame strips are from the original reels and belong to their creator; they are included for study only.</p>
+<div class=folio><span>How these reels are made</span><span>1</span></div>
+</section>
+
+<!-- 2 WHAT YOU ARE LOOKING AT -->
+<section class=page>
+<h2><span class=n>01</span>What you are looking at</h2>
+<p class=lead>Both clips are <b>motion graphics</b>: flat vector shapes and text, animated on a timeline. Nothing in them was generated by a video model, and nothing could have been. Video models cannot hold exact numbers, legible Arabic, one consistent flat style and a continuous 50-second scene. The craft is design and timing.</p>
+<table>
+<tr><th style="width:16%"></th><th>Clip A · marketplace hadith</th><th>Clip B · five steps for the nafs</th></tr>
+<tr><td>Length</td><td>52 s with only 2 hard cuts. Everything else is continuous animation.</td><td>45 s, about 4 cuts.</td></tr>
+<tr><td>Audio</td><td>A lecture excerpt: Arabic recitation of the hadith, then the English explanation. Soft music underneath. Captions land word by word with the voice.</td><td>Music only, no voice. The text carries the reel, so every line types or fades in word by word.</td></tr>
+<tr><td>Devices</td><td>A counter ticking 0 → 1,000,000. A grid filling cell by cell. A market with bustling figures and one figure lit with ripple rings. Arabic revealed phrase by phrase with its translation. A bar chart climbing. A full-screen "Why?" card. A closing card with the complete dua: "Save this. Use it."</td><td>A heart in the header that fills 0% → 100% as the steps progress. "STEP 01" to "STEP 05" pills. Stick figures praying, pushing a ball uphill, holding a heart. A checklist of pills ticking in. "Follow for more Sunnah reminders."</td></tr>
+<tr><td>Sources</td><td>"Jami' at-Tirmidhi 3428" in the corner for the whole clip.</td><td>"Bukhari 6464" and "Al-Hujurat 7" under the quotes.</td></tr>
+</table>
+<h3>The look, in one line</h3>
+<div class=pal><i style="background:#0b0a0a"></i><i style="background:#7a1f2b"></i><i style="background:#f3e3a8"></i><i style="background:#ffffff"></i></div>
+<p>Near-black background. Burgundy, cream, white. A geometric sans for statements, an italic serif for the one emphasised word ("marketplace", "love", "Why?"), and an Arabic calligraphic face with a small English translation under it. Nothing else, ever. The restraint is why it reads as premium.</p>
+<div class=folio><span>How these reels are made</span><span>2</span></div>
+</section>
+
+<!-- 3 RULES + FRAMES -->
+<section class=page>
+<h2><span class=n>01</span>The rules both clips obey</h2>
+<ul style="font-size:12pt">
+<li><b>One idea per reel, one sentence per beat.</b> Never more than about seven words on screen.</li>
+<li><b>Something moves every two to three seconds.</b> A word lands, a cell fills, a figure walks, a bar grows.</li>
+<li><b>Every beat gets its own device.</b> Counter, grid, market, chart, card. Nothing repeats inside one reel.</li>
+<li><b>Every claim has its source on screen.</b></li>
+<li><b>The last card asks for one thing</b> (save or follow) and shows the handle.</li>
+</ul>
+<figure style="margin-top:14pt"><img src="img/clip-b.png"><figcaption>Clip B · "How to make your nafs love good deeds." · 45 s · twelve frames across the reel</figcaption></figure>
+<figure><img src="img/clip-b-seconds.png"><figcaption>Clip B, one frame per second for the first 12 seconds. The header heart and the step pill stay fixed; only the centre changes.</figcaption></figure>
+<figure><img src="img/clip-a-seconds.png"><figcaption>Clip A, one frame per second from 12 s to 24 s. The Arabic is revealed phrase by phrase while the market keeps moving underneath.</figcaption></figure>
+<div class=folio><span>How these reels are made</span><span>3</span></div>
+</section>
+
+<!-- 4 THE ROUTE -->
+<section class=page>
+<h2><span class=n>02</span>The route: you direct, the AI builds</h2>
+<p class=lead style="font-size:12.5pt">You do not learn After Effects and you do not write code. You open an AI coding agent, describe the reel, watch the preview, and give notes. The agent writes the whole animation, the voice is generated, the captions sync themselves, and one command renders the video. It is how a director works with an animator, except the animator is Claude.</p>
+<div class=loop>
+<div><small>Step 1</small><b>Describe</b>Paste the script and the beat sheet. Say what each beat should look like in plain words.</div>
+<div><small>Step 2</small><b>Preview</b>The agent builds it and renders a preview. You watch it on your phone.</div>
+<div><small>Step 3</small><b>Give notes</b>"Counter too fast." "Hold the Arabic longer." "Make the heart fill in 4 steps." Repeat.</div>
+</div>
+<h3>What the AI does for you</h3>
+<table style="font-size:10pt;margin-bottom:0" class=tight>
+<tr><th style="width:24%">Job</th><th style="width:26%">Tool</th><th>What it does</th></tr>
+<tr><td>Script, hooks, beat sheet</td><td>Claude (chat)</td><td>Drafts ten hooks and a beat-by-beat script from your source text. You pick and edit.</td></tr>
+<tr><td>Voice</td><td>ElevenLabs</td><td>Reads the script with pauses and tone, returns word timestamps that drive the captions.</td></tr>
+<tr><td>Design system</td><td>Claude Code</td><td>Writes the palette, fonts and the 15 to 20 vector elements (figure, heart, stall, grid cell, pill, card) as reusable parts.</td></tr>
+<tr><td>Animation</td><td>Claude Code + Remotion</td><td>Builds every scene, the counter, the grid, the kinetic captions and the transitions, and renders the MP4. Remotion is a free video library the agent uses under the hood; you never edit its files.</td></tr>
+<tr><td>Sound</td><td>Artlist or Suno for the bed; the agent makes small SFX</td><td>Music under the voice, ducked automatically. Ticks, dings and whooshes on the key hits.</td></tr>
+<tr><td>Cover, caption, hashtags</td><td>Claude Code</td><td>Renders a cover frame with the hook on it and writes the caption.</td></tr>
+<tr><td>Quality check</td><td>Claude Code</td><td>Looks at frames of its own render and reports what is off before you watch.</td></tr>
+</table>
+<div class=folio><span>How these reels are made</span><span>4</span></div>
+</section>
+
+<!-- 5 SETUP -->
+<section class=page>
+<h2><span class=n>03</span>Set it up once (about an hour)</h2>
+<div class=card><span class=t>10 min</span><h3>1. Accounts</h3><p>Claude Pro (includes Claude Code). ElevenLabs Starter. Artlist or Suno for music. All monthly, all cancellable.</p></div>
+<div class=card><span class=t>15 min</span><h3>2. Install</h3><p>Install Node.js (nodejs.org, the LTS button) and Claude Code (the install line is on claude.com/code). Make an empty folder called <b>reels</b>. Open Terminal, type <b>cd reels</b>, then <b>claude</b>. That is the whole setup.</p></div>
+<div class=card><span class=t>30 min</span><h3>3. Paste the starter prompt</h3><p>Copy the block below into Claude Code. It builds the project and the design system, and renders a 5-second test so you know everything works.</p></div>
+<div class=prompt><span class=l>Starter prompt</span>
+Set up a Remotion project in this folder for Instagram Reels (1080x1920, 30 fps).
+Build a design system I will reuse for every reel:
+- background #0b0a0a; colours burgundy #7a1f2b, cream #f3e3a8, white
+- fonts: Inter Tight for statements, Source Serif 4 italic for one emphasised
+  word, Amiri for Arabic with a small English translation under it
+- reusable parts: kinetic caption (words appear one by one from a timestamps
+  file), number counter, waffle grid that fills cell by cell, bar chart, step
+  pill, progress heart, stick figure (standing, praying, pushing, holding a
+  heart), full-screen quote card, closing card with a handle
+- a small source line that sits in a corner for the whole reel
+Then render a 5-second test showing the counter and the grid so I can check it.
+Keep everything in plain components so you can reuse them in later reels.</div>
+<div class=card><span class=t>10 min</span><h3>4. Add your voice key</h3><p>Paste your ElevenLabs API key when the agent asks for it. It stores it in a local file that never leaves your machine and writes a small script that turns any text into an MP3 plus word timestamps. After this hour you have what the clips' creator built by hand over months: a kit of parts in their style, ready to be told what to do.</p></div>
+<div class=folio><span>How these reels are made</span><span>5</span></div>
+</section>
+
+<!-- 6 ONE REEL A -->
+<section class=page>
+<h2><span class=n>04</span>Making one reel</h2>
+<div class=card><span class=t>30 to 45 min</span><h3>1. Script and beats</h3><p>In Claude chat, paste the hadith or passage and the rules from page 3. Ask for ten hooks and a 12-beat script. Pick one hook, cut anything you would not say out loud, and check the source yourself.</p></div>
+<div class=prompt><span class=l>Script prompt</span>
+Here is the source: [paste the hadith or passage with its reference]
+Write 10 hooks for a 45 to 55 second Instagram Reel in the style of flat
+motion-graphics explainers. Then write a 12-beat script: one line per beat,
+max 7 words on screen, one idea per beat, the payoff in the last quarter,
+a final card that asks the viewer to save it. Do not invent any reference.
+For each beat suggest one visual device (counter, grid, figure, chart, card).</div>
+<div class=card><span class=t>10 min</span><h3>2. Voice</h3><p>Tell the agent: "Narrate this script with ElevenLabs, calm and warm, with a pause before the last line." It returns the MP3 and the word timestamps. Or use your own recording or a lecture excerpt (ask the speaker, credit them on screen).</p></div>
+<div class=card><span class=t>60 to 90 min</span><h3>3. Build</h3><p>Paste the beat sheet into Claude Code with the build prompt. It assembles the scenes from your kit and renders a preview. The first pass is usually 70% there.</p></div>
+<div class=prompt><span class=l>Build prompt</span>
+Build reel 01 from this beat sheet using the design system: [paste beats]
+Voice is audio/reel01.mp3 with words in audio/reel01-words.json.
+Captions must land on the word timings. Each beat gets its own device,
+no device repeats. Something must move at least every 2.5 seconds.
+Hold the source card for 4 seconds. End with the closing card and my handle.
+Render a preview, then look at 12 frames of it and tell me what feels off.</div>
+<div class=folio><span>How these reels are made</span><span>6</span></div>
+</section>
+
+<!-- 7 ONE REEL B -->
+<section class=page>
+<h2><span class=n>04</span>Making one reel, continued</h2>
+<div class=card><span class=t>45 to 90 min</span><h3>4. Notes, three to six rounds</h3><p>Watch on your phone. Give short notes: "beat 4 too fast", "Arabic needs 2 more seconds", "the figure should walk in from the left", "music louder at the end". Each round takes the agent a few minutes.</p></div>
+<div class=prompt><span class=l>Notes, as you would actually type them</span>
+beat 2: counter should take 3 s not 1.5, ease out at the end
+beat 5: hold the Arabic until the translation finishes, then fade both
+beat 7: the figure walks in from the left, stops under the stall
+beat 9: bar chart grows one bar per word, last bar brighter
+end card: 4 s hold, then cut, no fade</div>
+<div class=card><span class=t>20 min</span><h3>5. Sound, cover, caption</h3><p>"Add the music bed from music/bed-2.mp3, duck it under the voice, put a soft tick on each counter step and a chime on the final number. Render the cover from the hook frame. Write the caption with one call to action and three hashtags."</p></div>
+<div class=callout><b>Total: about 2.5 to 4 hours of your attention per reel.</b> The agent's time runs in parallel while you do something else. The first reel takes a day because you are learning how to give notes.</div>
+<h3 style="margin-top:18pt">What the AI still does not do</h3>
+<ul style="font-size:11.5pt">
+<li><b>Choose the one idea.</b> It gives ten; the choice is still a human one.</li>
+<li><b>Feel the timing.</b> It builds what it is told; whether a beat drags is a human call.</li>
+<li><b>Verify a source.</b> References still get checked by a person, every time.</li>
+<li><b>Watch it like a stranger.</b> The creator of these clips clearly does, many times, on a phone.</li>
+</ul>
+<div class=folio><span>How these reels are made</span><span>7</span></div>
+</section>
+
+<!-- 8 COST -->
+<section class=page>
+<h2><span class=n>05</span>Cost and credits</h2>
+<p>Prices are approximate for October 2026 and change often. Check before subscribing.</p>
+<table>
+<tr><th>Item</th><th>Plan</th><th style="text-align:right">Per month</th></tr>
+<tr><td>Claude Pro (chat + Claude Code)</td><td>Enough for 2 to 3 reels a week. Heavy daily use may need the Max plan.</td><td class=n>US$20</td></tr>
+<tr><td>ElevenLabs Starter</td><td>30,000 credits. A 50-second narration is about 1,000 characters.</td><td class=n>US$5</td></tr>
+<tr><td>Music</td><td>Artlist or Epidemic (licensed library) or Suno (generated beds). Uppbeat's free tier works with attribution.</td><td class=n>US$10 to 17</td></tr>
+<tr><td>Remotion</td><td>Free for individuals and teams of up to three people.</td><td class=n>US$0</td></tr>
+<tr><td>Node.js, fonts, Whisper</td><td>Free.</td><td class=n>US$0</td></tr>
+<tr><td><b>Total</b></td><td></td><td class=n>US$35 to 42</td></tr>
+</table>
+<div class=two style="margin-top:10pt">
+<div><h3 style="margin-top:0">Credits per reel</h3>
+<ul>
+<li><b>Voice:</b> about 1,000 ElevenLabs credits for one clean take, 2,000 to 3,000 with retakes. Starter covers about ten reels a month. A lecture excerpt costs zero.</li>
+<li><b>Video-model credits:</b> none. These reels never touch Kling, Veo or Sora.</li>
+<li><b>Agent usage:</b> inside the Claude subscription. A reel with five rounds of notes fits comfortably in Pro.</li>
+</ul></div>
+<div><h3 style="margin-top:0">Time per reel</h3>
+<table>
+<tr><td>First reel ever</td><td class=n>1 day</td></tr>
+<tr><td>Reels 2 to 5</td><td class=n>4 to 5 h</td></tr>
+<tr><td>Once the kit is mature</td><td class=n>2.5 to 4 h</td></tr>
+<tr><td>Of which your attention</td><td class=n>about half</td></tr>
+</table></div>
+</div>
+<div class=callout style="margin-top:16pt">If someone tells you to make these with an AI video model: a 50-second reel is ten 5-second generations at roughly US$0.50 to 2 each, so US$5 to 20 per reel before retakes, and the result will not have the numbers, the Arabic, the consistency or the sync. Money is not the problem. The style is.</div>
+<p class=lead style="margin-top:12pt">The creator of these clips built them by hand. The route above builds them by describing them. The taste is the part that does not transfer.</p>
+<div class=folio><span>How these reels are made</span><span>8</span></div>
+</section>
+
+<!-- 9 RETAKES -->
+<section class=page>
+<h2><span class=n>06</span>Retakes, remakes and trials</h2>
+<p class=lead>The subscription numbers on the previous page assume every reel comes out right first time. None does. This is what the iteration actually costs.</p>
+<table style="font-size:10pt">
+<tr><th style="width:20%">What gets redone</th><th style="width:34%">How often, typically</th><th>What it costs</th></tr>
+<tr><td>Voice retakes</td><td>2 to 4 takes per reel: a changed line, a pause in the wrong place, a word pronounced oddly.</td><td>About 1,000 ElevenLabs credits per take, so 2,000 to 4,000 per reel. Starter (30,000) covers 7 to 10 reels a month with retakes. Above that, Creator is about US$22 for 100,000.</td></tr>
+<tr><td>Rounds of notes</td><td>3 to 6 rounds per reel. The first reel of a new style takes 8 to 10.</td><td>Agent usage inside the Claude plan. Pro handles one reel a day comfortably. Two reels a day with many rounds can hit Pro's usage window; Max is about US$100 and removes that ceiling.</td></tr>
+<tr><td>Re-renders</td><td>One per round of notes, 1 to 3 minutes each on a normal laptop.</td><td>Free. Nothing leaves the machine.</td></tr>
+<tr><td>Music swaps</td><td>1 to 3 tries until the bed sits under the voice.</td><td>Library plans are unlimited. Suno is roughly 10 credits a song, so a US$10 plan covers more swaps than anyone needs.</td></tr>
+<tr><td>Remaking a reel after posting</td><td>Occasionally: a wrong reference, a beat that dragged in the retention curve.</td><td>30 to 60 minutes of notes plus maybe one voice retake. No new money.</td></tr>
+<tr><td>Throwaway trials</td><td>The first 2 or 3 reels are practice. Most people do not post them.</td><td>About two days of time and 5,000 to 8,000 ElevenLabs credits in total. Nothing beyond the first month's subscriptions.</td></tr>
+</table>
+<div class=folio><span>How these reels are made</span><span>9</span></div>
+</section>
+
+<!-- 10 TOTALS -->
+<section class=page>
+<h2><span class=n>06</span>Realistic monthly totals</h2>
+
+<table>
+<tr><th>Rhythm</th><th>Subscriptions</th><th>Credits used</th><th style="text-align:right">Money</th></tr>
+<tr><td>Learning month, 2 to 3 practice reels, 1 or 2 posted</td><td>Claude Pro, ElevenLabs Starter, music</td><td>10,000 to 15,000 voice credits</td><td class=n>US$35 to 42</td></tr>
+<tr><td>Steady, 4 reels a month</td><td>same</td><td>10,000 to 16,000 voice credits</td><td class=n>US$35 to 42</td></tr>
+<tr><td>Heavy, 8 to 12 reels a month</td><td>Claude Max, ElevenLabs Creator, music</td><td>25,000 to 45,000 voice credits</td><td class=n>US$130 to 140</td></tr>
+</table>
+<div class=callout>The pattern: money stays flat and small. What scales with ambition is attention, roughly 2.5 to 4 hours of it per finished reel, plus the two practice days at the start.</div>
+<h3>What the first weeks look like</h3>
+<p>Day one is setup and copying a single beat from one of these clips to learn how notes work. Day two is building the kit of parts. Reel one takes most of a day and is usually thrown away. Reel two is where the style starts to hold. By reel four or five the kit is mature and a reel is an afternoon.</p>
+<div class=folio><span>How these reels are made</span><span>10</span></div>
+
+</section>
+</body></html>
