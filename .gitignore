@@ -10,3 +10,25 @@ video/audio/
 video/avatar-poc/*.mp4
 video/avatar-poc/*.mp3
 video/avatar-poc/photo.png
+.claude/worktrees/
+
+# ---- Marketing media and personal assets: never commit ----
+# Covers, slides, carousels, rendered reels, clips, voice samples, PDFs
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.pdf
+*.psd
+# Voice samples of a real voice
+insta-ai/voice-samples/
+# Old backups
+*.bak
+
+# Local Claude session launcher
+/resume.sh
