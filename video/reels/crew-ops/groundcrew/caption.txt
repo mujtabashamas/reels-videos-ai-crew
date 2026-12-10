@@ -1,0 +1,11 @@
+One operator. 5 AI crews. Zero busywork.
+
+We run our own day on AI crews: business development (projects, clients and outreach across platforms), freelance work across every platform, Shopify and eBay stores, content, and trading discipline. Each crew has a daily task list and logs everything it does.
+
+One console shows every crew, every task, every day. Plain markdown files, no database.
+
+The crew console goes open source soon.
+
+Want a crew for your business? groundcrew.studio
+
+#aicrews #aiautomation #groundcrew

@@ -1,0 +1,9 @@
+Groundcrew reel audio
+
+reel-voice-infinity.mp4  music: "Infinity" by Arulo (Mixkit, Corporate), from 0:20
+reel-voice-closeup.mp4   music: "Close Up" by Michael Ramir C. (Mixkit, Corporate), from 0:04
+Licence: Mixkit Stock Music Free License (commercial use, no attribution): https://mixkit.co/license/#musicFree
+Track files: video/music/mixkit/440.mp3, 1167.mp3
+
+Voice: ElevenLabs premade voice "Brian" (eleven_multilingual_v2). Lines in video/audio/gc/.
+SFX: own library (video/audio/chain1-sfx-tick/soft).

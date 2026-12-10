@@ -1,0 +1,9 @@
+Stop hiring. Start automating. (DM me before your competitor does.)
+
+I run 5 AI crews: business development (projects, clients and outreach across platforms), freelance work across every platform, my Shopify and eBay stores, content, and trading. Each crew has its own daily task list and logs everything it does.
+
+One dashboard shows every crew, every task, every day. Plain markdown files, no database.
+
+Open-sourcing it soon. Want your own AI crew? DM me.
+
+#aicrews #automation #buildinpublic

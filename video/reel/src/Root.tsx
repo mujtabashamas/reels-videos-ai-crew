@@ -1,3 +1,7 @@
+import { CrewReel, CrewReelCover, CREWREEL_FRAMES, crewReelFrames } from "./CrewReel";
+import { SevenX2Cover } from "./SevenX2Cover";
+import { SevenX2, SEVENX2_FRAMES } from "./SevenX2";
+import { SevenX1, SEVENX1_FRAMES } from "./SevenX1";
 import { Composition } from "remotion";
 import { Reel1C, R1C_FRAMES } from "./Reel1C";
 import { S2Template, S2_TEMPLATE_FRAMES } from "./s2/Template";
@@ -40,8 +44,13 @@ import { Ep2, EP2_FRAMES, Ep2Poster } from "./Ep2";
 import { Ep3, EP3_FRAMES, Ep3Poster } from "./Ep3";
 import { Ep4, EP4_FRAMES, Ep4Poster } from "./Ep4";
 import { CadRender } from "./CadRender";
+import { AiEnc1, AIENC1_FRAMES } from "./AiEnc1";
+import { AiEnc2, AIENC2_FRAMES, AIENC2_CTA_FRAMES, AiEnc2Cover, AiEnc2CoverAlt, AiEnc2LinkedIn } from "./AiEnc2";
 export const Root = () => (
   <>
+    <Composition id="SevenX2Cover" component={SevenX2Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="SevenX2" component={SevenX2} durationInFrames={SEVENX2_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="SevenX1" component={SevenX1} durationInFrames={SEVENX1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel1Final" component={Reel1C} durationInFrames={R1C_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel2" component={Reel2} durationInFrames={R2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Reel3" component={Reel3} durationInFrames={R3_FRAMES} fps={30} width={1080} height={1920} />
@@ -97,5 +106,19 @@ export const Root = () => (
     <Composition id="S2Template" component={S2Template} durationInFrames={S2_TEMPLATE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CadRenderWide" component={CadRender} durationInFrames={1} fps={30} width={1904} height={1440} />
     <Composition id="CadRenderCard" component={CadRender} durationInFrames={1} fps={30} width={1936} height={992} />
+    <Composition id="AiEnc1" component={AiEnc1} durationInFrames={AIENC1_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2" component={AiEnc2} durationInFrames={AIENC2_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2Personal" component={AiEnc2} defaultProps={{ cta: "personal" as const }} durationInFrames={AIENC2_CTA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2Groundcrew" component={AiEnc2} defaultProps={{ cta: "groundcrew" as const }} durationInFrames={AIENC2_CTA_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2CoverPersonal" component={AiEnc2Cover} defaultProps={{ brand: "personal" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2CoverB" component={AiEnc2CoverAlt} defaultProps={{ v: "B" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2CoverC" component={AiEnc2CoverAlt} defaultProps={{ v: "C" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2CoverD" component={AiEnc2CoverAlt} defaultProps={{ v: "D" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="AiEnc2LinkedIn" component={AiEnc2LinkedIn} durationInFrames={1} fps={30} width={1080} height={1350} />
+    <Composition id="AiEnc2CoverGroundcrew" component={AiEnc2Cover} defaultProps={{ brand: "groundcrew" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="CrewReel" component={CrewReel} durationInFrames={crewReelFrames("personal")} fps={30} width={1080} height={1920} />
+    <Composition id="CrewReelCover" component={CrewReelCover} durationInFrames={1} fps={30} width={1080} height={1920} />
+    <Composition id="CrewReelGC" component={CrewReel} defaultProps={{ variant: "groundcrew" as const }} durationInFrames={CREWREEL_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="CrewReelGCCover" component={CrewReelCover} defaultProps={{ variant: "groundcrew" as const }} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );

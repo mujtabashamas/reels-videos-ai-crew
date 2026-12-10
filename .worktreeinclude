@@ -1,0 +1,6 @@
+# Git-ignored files copied into every Claude worktree (secrets and avatar test assets)
+video/.env
+video/avatar-poc/photo.png
+video/avatar-poc/voice-A.mp3
+video/avatar-poc/voice-B.mp3
+video/avatar-poc/heygen-A.mp4

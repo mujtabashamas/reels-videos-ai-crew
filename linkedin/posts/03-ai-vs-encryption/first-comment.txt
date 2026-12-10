@@ -1,0 +1,1 @@
+Sources: SIKE (post-quantum candidate) broken in 2022 by Castryck & Decru; DeepMind AlphaEvolve (2025, 4×4 matrix multiplication); IMO 2025 gold-level results from Google DeepMind and OpenAI. The AI-and-encryption claims this week are reported, not yet confirmed.
