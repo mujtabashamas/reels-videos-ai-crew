@@ -32,3 +32,6 @@ insta-ai/voice-samples/
 
 # Local Claude session launcher
 /resume.sh
+
+# Daily agentic status logs (may name employers, clients, trades)
+/agentic-status/
